@@ -2,7 +2,7 @@
 
 > *"算法牵红线，我们来验证。"*
 
-**赛博恋爱配对分析工具** - 一个用于蒸馏相亲双方信息、分析性格兼容性、生成配对报告的 AI Skill。
+**赛博恋爱配对分析工具** - 一个用于蒸馏相亲双方信息、分析性格兼容性、生成配对报告的 AI Skill。 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](README.md)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://python.org)
